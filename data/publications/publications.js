@@ -181,7 +181,7 @@ var PUBLICATIONS = [
 
   // --- Revues internationales ---
     {
-    id: "pacbayes-disintegration-2026", group: "group-preprints", year: 2026, month: 11,
+    id: "pacbayes-disintegration-2026", group: "group-revues-intl", year: 2026, month: 11,
     title: "On the Disintegration of the Stochastic Majority Vote: from PAC-Bayesian Bounds to a Self-Bounding Algorithm",
     authors: "J. Bastian, B. Leblanc, P. Germain, A. Habrard, G. Metzler, E. Morvant, P. Viallard",
     authorIds: ["jbastian", "bleblanc", "pgermain", "ahabrard",  "gmetzler", "emorvant", "pviallard"],
